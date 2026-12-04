@@ -1,6 +1,6 @@
-# Bhopal CivicConnect
+# MadhyaPradesh Civic
 
-A MERN-based platform for reporting, tracking and managing civic issues in Bhopal.
+A MERN-based platform for reporting, tracking and managing civic issues in MadhyaPradesh.
 
 ## Tech Stack
 - Frontend: React + Vite + Tailwind CSS
